@@ -1,0 +1,10 @@
+interface:
+  display_name: "3D Web Experience"
+  short_description: "Interactive 3D scenes and motion-led UIs"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#7C3AED"
+  default_prompt: "Use $3d-web-experience to design a performant browser 3D experience for this page."
+
+policy:
+  allow_implicit_invocation: true

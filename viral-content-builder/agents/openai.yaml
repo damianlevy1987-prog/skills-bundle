@@ -1,0 +1,10 @@
+interface:
+  display_name: "Viral Content Builder"
+  short_description: "Hooks, scripts, captions, and repurposing"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#FF2D55"
+  default_prompt: "Use $viral-content-builder to turn this idea into platform-native hooks, scripts, captions, and a repurposing plan."
+
+policy:
+  allow_implicit_invocation: true

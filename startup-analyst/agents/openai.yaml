@@ -1,0 +1,10 @@
+interface:
+  display_name: "Startup Analyst"
+  short_description: "Evaluate startup ideas and business cases"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#2563EB"
+  default_prompt: "Use $startup-analyst to assess this startup idea's market, competitors, risks, and business case."
+
+policy:
+  allow_implicit_invocation: true
